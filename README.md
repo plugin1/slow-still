@@ -43,4 +43,4 @@ npm run dev:all:pglite   # 打開 http://localhost:5173
 
 ---
 
-團隊：鄧杰修（前端、後端）、張姜盼盼（PM、QA、美術）。原始專案：[toolmenj/manxin](https://github.com/toolmenj/manxin)。木吉他音效：tonejs-instruments（University of Iowa），CC BY 3.0。
+團隊：toolmenj（前端、後端）、plugin1（PM、QA、美術）。原始專案：[toolmenj/manxin](https://github.com/toolmenj/manxin)。木吉他音效：tonejs-instruments（University of Iowa），CC BY 3.0。
